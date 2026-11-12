@@ -2,8 +2,8 @@ name: Baidu Tieba Auto Sign
 
 on:
   schedule:
-    # 上海时区当天 8:15 和 16:15（对应 UTC 当天 00:15 和当天 8:15）
-    - cron: '15 0,4 * * *'
+    # 上海时区当天 8:15 和 15:15（对应 UTC 当天 00:15 和当天 3:15）
+    - cron: '15 0,3 * * *'
   workflow_dispatch:
 
 jobs:
